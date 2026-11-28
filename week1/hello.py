@@ -1,0 +1,13 @@
+print("hello world")
+print("my first python program")
+print("today is 2026-10-19")
+print("1+1")
+A =2
+print(A)
+print(1+2)
+print(A+1)
+print("A+1")
+print(2//10)
+print("我今天学习了python语法"+"python is fun")
+print("我今天学习了python语法","python is fun")
+print(1 + "2")
